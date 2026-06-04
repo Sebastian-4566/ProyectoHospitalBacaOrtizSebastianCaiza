@@ -1,0 +1,1 @@
+Paciente: Sebastian Caiza | Temp: 40grados | Presión: alta | Habitación: 5

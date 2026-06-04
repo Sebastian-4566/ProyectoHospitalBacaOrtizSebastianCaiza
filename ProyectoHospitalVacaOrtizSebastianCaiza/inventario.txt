@@ -1,0 +1,2 @@
+Medicamento: paracetamol, finalin | Cantidad: 45gramos | Stock: 7
+Medicamento: paracetamol | Cantidad: 5 tabletas | Stock: 100 unidades
